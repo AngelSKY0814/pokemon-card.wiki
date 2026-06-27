@@ -1,2 +1,2 @@
-*パック最新情報
+&size(30){パック最新情報}
 <img width="831" height="511" alt="スクリーンショット 2026-06-27 114139" src="https://github.com/user-attachments/assets/7ee6a164-31df-4607-8654-09a33447b3f6" />
